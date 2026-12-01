@@ -5,6 +5,14 @@
 Формат основан на [стандарте формата CHANGELOG](https://keepachangelog.com/en/1.0.0/),
 и придерживается [правил версионирования](https://semver.org/spec/v2.0.0.html).
 
+## [ [0.5.0](https://github.com/jujelitsa/framework/releases/tag/0.5.0) ] - 01.12.2026
+
+- Реализовано:
+  - Интерфейс кеширования
+  - Интерфейс публикации событий
+- Изменено:
+  - Формирование имен events в контроллере
+
 ## [ [0.4.0](https://github.com/jujelitsa/framework/releases/tag/0.4.0) ] - 03.08.2026
 
 - Реализовано:
